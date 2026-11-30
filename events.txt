@@ -2,4 +2,6 @@ cat << 'EOF' > events.txt
 1. TechFest 2026 - Annual Coding & Robotics Symposium
 2. Cultural Night - Music, Dance, and Drama Showcase
 3. HackAmity - 24-Hour Inter-College Hackathon
+4. AI & Cloud Workshop - Hands-on Seminar
+5. Annual Sports Meet - Track and Field Events
 EOF
