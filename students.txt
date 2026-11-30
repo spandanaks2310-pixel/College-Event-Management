@@ -1,0 +1,7 @@
+cat << 'EOF' > students.txt
+1. Spandana K S - Reg No: 101 - Event: TechFest 2026
+2. Sahana- Reg No: 102 - Event: HackAmity
+3. Satwika - Reg No: 103 - Event: Cultural Night
+4. Shirisha - Reg No: 104 - Event: TechFest 2026
+5. Rohan Verma - Reg No: 105 - Event: HackAmity
+EOF
